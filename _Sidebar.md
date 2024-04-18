@@ -1,3 +1,3 @@
 [Casa](Home)
 
-[Pag 2](Page 2)
+[Pag 2](Página 2)
